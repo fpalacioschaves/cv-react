@@ -20,7 +20,7 @@ export const teachingExperience = [
     },
   },
   {
-    period: { es: 'Oct 2024 – Actualidad', en: 'Oct 2024 – Present' },
+    period: { es: 'Oct 2024 – Agosto 2026', en: 'Oct 2024 – August 2026' },
     role: {
       es: 'Profesor DAM/DAW',
       en: 'Vocational teacher (DAM/DAW)',
