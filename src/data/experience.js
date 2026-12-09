@@ -1,5 +1,25 @@
 export const teachingExperience = [
   {
+    period: { es: 'Sep 2026 – Actualidad', en: 'Sep 2026 – Present' },
+    role: {
+      es: 'Profesor de DAM y DAW',
+      en: 'DAM/DAW teacher',
+    },
+    org: 'UTAMED',
+    location: {
+      es: 'Málaga',
+      en: 'Málaga',
+    },
+    bullets: {
+      es: [
+        'Docencia en los ciclos formativos de Desarrollo de Aplicaciones Multiplataforma (DAM) y Desarrollo de Aplicaciones Web (DAW) desde principio de curso.',
+      ],
+      en: [
+        'Teaching on the Cross-Platform Application Development (DAM) and Web Application Development (DAW) vocational training programmes since the start of the academic year.',
+      ],
+    },
+  },
+  {
     period: { es: 'Oct 2024 – Actualidad', en: 'Oct 2024 – Present' },
     role: {
       es: 'Profesor DAM/DAW',
