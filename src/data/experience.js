@@ -2,8 +2,8 @@ export const teachingExperience = [
   {
     period: { es: 'Sep 2026 – Actualidad', en: 'Sep 2026 – Present' },
     role: {
-      es: 'Profesor de DAM y DAW',
-      en: 'DAM/DAW teacher',
+      es: 'Profesor de Lenguaje de Marcas, Programación y Entornos de Desarrollo',
+      en: 'Markup Languages, Programming and Development Environments teacher',
     },
     org: 'UTAMED',
     location: {
@@ -13,9 +13,13 @@ export const teachingExperience = [
     bullets: {
       es: [
         'Docencia en los ciclos formativos de Desarrollo de Aplicaciones Multiplataforma (DAM) y Desarrollo de Aplicaciones Web (DAW) desde principio de curso.',
+        'Profesor de Lenguaje de Marcas, Programación y Entornos de Desarrollo.',
+        'Colaboración en la creación de contenidos de Sistemas Microinformáticos y Redes (SMR) para el curso siguiente.',
       ],
       en: [
         'Teaching on the Cross-Platform Application Development (DAM) and Web Application Development (DAW) vocational training programmes since the start of the academic year.',
+        'Teaching Markup Languages, Programming and Development Environments.',
+        'Contributing to the creation of Microcomputer Systems and Networks (SMR) content for the next academic year.',
       ],
     },
   },
