@@ -59,7 +59,7 @@ export default function App() {
   const styles = createStyles(theme)
   const t = TEXT[lang]
   const offersText = offers[lang]
-  const navLinks = NAV_LINKS[lang]
+  const navLinks = [...NAV_LINKS[lang].slice(0,-1), { id: "cognalia", label: "Cognalia" }, ...NAV_LINKS[lang].slice(-1)]
 
   useEffect(() => {
     if (typeof window === 'undefined') return
@@ -324,6 +324,12 @@ export default function App() {
             featuredProjects={featuredProjects}
             latestProjects={latestProjects}
           />
+          <section id="cognalia" className="cv-cognalia">
+            <h2>Cognalia.</h2>
+            <p className="cv-cognalia-lead">{lang === 'es' ? 'Formación y tecnología al servicio del aprendizaje.' : 'Training and technology in the service of learning.'}</p>
+            <p>{lang === 'es' ? 'Una iniciativa centrada en la formación y el desarrollo de competencias profesionales.' : 'An initiative focused on training and professional skills development.'}</p>
+            <a href="https://cognalia.es/" target="_blank" rel="noreferrer">{lang === 'es' ? 'Conocer Cognalia' : 'Explore Cognalia'} ↗</a>
+          </section>
           <EducationSection t={t} styles={styles} lang={lang} education={education} />
           <SkillsSection t={t} styles={styles} lang={lang} skills={skills} />
           <ContactSection
