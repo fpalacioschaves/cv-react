@@ -266,3 +266,15 @@
 @media screen and (max-width:720px) {
 .cv-education-list,.cv-skill-map,.cv-skill-details,#contacto .cv-section-panel>div {grid-template-columns:1fr!important;}
 }
+
+@media screen {
+.cv-footer-card {background:var(--paper)!important;color:var(--ink)!important;border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important;clip-path:none!important;overflow:visible!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important;margin:0!important;padding:clamp(32px,6vw,80px) 0!important;}
+.cv-footer-card * {color:var(--ink)!important;}
+.cv-footer-main {display:flex!important;flex-wrap:wrap!important;justify-content:space-between!important;align-items:flex-start!important;gap:32px!important;}
+.cv-footer-main>div {min-width:0!important;}
+.cv-footer-name {display:block!important;font-size:clamp(24px,4vw,48px)!important;letter-spacing:-.045em!important;line-height:1.1!important;overflow-wrap:anywhere!important;}
+.cv-footer-role,.cv-footer-tagline {display:block!important;margin-top:12px!important;}
+.cv-footer-links {display:flex!important;flex-wrap:wrap!important;gap:16px!important;}
+.cv-footer-links a {color:var(--link)!important;}
+.cv-footer-meta {display:flex!important;flex-wrap:wrap!important;gap:12px!important;justify-content:space-between!important;border-top:1px solid var(--line)!important;margin-top:32px!important;padding-top:16px!important;}
+}
