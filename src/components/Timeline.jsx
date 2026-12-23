@@ -86,12 +86,9 @@ export function Timeline({ items, styles, lang }) {
                 )}
               </div>
               <div className="cv-timeline-description">
-              <div style={{ ...styles.role, fontSize: isCurrent ? '1.05rem' : styles.role.fontSize }}>
-                {item.role[lang]}
-              </div>
-              <div style={styles.org} className="cv-timeline-org">
-                {item.org} · {item.location[lang]}
-              </div>
+              <div className="cv-timeline-org">{item.org}</div>
+              <div className="cv-timeline-role">{item.role[lang]}</div>
+              <div className="cv-timeline-location">{item.location[lang]}</div>
               <ul style={styles.bullets} className="cv-timeline-bullets">
                 {item.bullets[lang].map((bullet) => (
                   <li key={bullet} style={styles.bulletItem}>
