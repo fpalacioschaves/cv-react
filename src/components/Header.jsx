@@ -24,9 +24,9 @@ export function Header({ t, styles, theme, lang, onToggleTheme, onToggleLang, ch
       <header style={styles.header} className="cv-header">
         <div className="cv-hero-main" style={styles.heroContent}>
           <p className="cv-hero-kicker">{es ? 'Málaga, España · Profesor DAM / DAW' : 'Málaga, Spain · DAM / DAW teacher'}</p>
-          <h1 className="cv-hero-name" style={styles.name}>Francisco<br/>Palacios <span>Chaves.</span></h1>
+          <h1 className="cv-hero-name" style={styles.name}><span>Francisco</span><span>Palacios Chaves.</span></h1>
           <p style={styles.subtitle} className="cv-hero-headline">{t.headline}</p>
-          <p className="cv-hero-promise">{es ? 'Matemáticas, código y educación.' : 'Mathematics, code and education.'}</p>
+          <p className="cv-hero-promise">{es ? 'Entender. Crear. Enseñar.' : 'Understand. Create. Teach.'}</p>
           <p style={styles.heroSummary} className="cv-hero-summary">{t.heroSummary}</p>
           <div className="cv-hero-actions" style={styles.heroActions}>
             <a href="#proyectos" className="cv-primary-action">{es ? 'Explorar proyectos' : 'Explore projects'} <span aria-hidden="true">↗</span></a>
@@ -49,6 +49,11 @@ export function Header({ t, styles, theme, lang, onToggleTheme, onToggleLang, ch
           </div>
         </aside>
       </header>
+      <div className="cv-story-strip" aria-label={es ? "Mi trayectoria" : "My journey"}>
+        <a href="#formacion"><small>01 / {es ? "El origen" : "The origin"}</small><strong>{es ? "Matemáticas" : "Mathematics"}</strong><span>↘</span></a>
+        <a href="#programacion"><small>02 / {es ? "La práctica" : "The practice"}</small><strong>{es ? "Desarrollo" : "Development"}</strong><span>↘</span></a>
+        <a href="#docencia"><small>03 / {es ? "El propósito" : "The purpose"}</small><strong>{es ? "Educación" : "Education"}</strong><span>↘</span></a>
+      </div>
     </>
   )
 }
