@@ -406,8 +406,4 @@
 }
 @media screen {
 .cv-credential-group h3 {font-family:inherit!important;font-size:clamp(20px,2vw,28px)!important;line-height:1.3!important;letter-spacing:normal!important;}
-#formacion .cv-offers-grid {align-items:stretch!important;}
-#formacion .cv-offer-card {display:flex!important;flex-direction:column!important;gap:16px!important;margin:0!important;}
-#formacion .cv-offer-card > div {margin:0!important;}
-#formacion .cv-offer-card > p {margin:0!important;}
 }
