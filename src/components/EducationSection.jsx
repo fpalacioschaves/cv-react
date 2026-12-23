@@ -12,11 +12,11 @@ export function EducationSection({ t, styles, lang, education }) {
       {groups.map(group => (
         <div className="cv-credential-group" key={group.title}>
           <h3>{group.title}</h3>
-          <div className="cv-credential-grid">
+          <div className="cv-offers-grid">
             {group.items.map(item => (
-              <article className="cv-credential" key={item.title.es}>
-                <p className="cv-credential-center">{item.center[lang]} {item.extra || ''}</p>
-                <h4>{item.title[lang]}</h4>
+              <article className="cv-offer-card" style={styles.quickFact} key={item.title.es}>
+                <div style={styles.offersTitle}>{item.title[lang]}</div>
+                <p style={styles.paragraph}>{item.center[lang]} {item.extra || ''}</p>
               </article>
             ))}
           </div>
