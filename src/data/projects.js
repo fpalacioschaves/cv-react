@@ -18,12 +18,10 @@ export const featuredProjects = [
       en: 'DAM/DAW teaching materials',
     },
     language: 'Notion',
-    url: 'https://app.notion.com/p/fpalacios-atu/Desarrollo-de-Aplicaciones-Web-61a7c950d2b2497386cdd2c7f1212c51',
-    linkLabel: { es: 'Consultar materiales en Notion', en: 'Explore teaching materials in Notion' },
     tags: ['Programación', 'Bases de datos', 'DES/DEC', 'Lenguajes de Marcas', 'WordPress'],
     description: {
-      es: 'Materiales publicados en Notion: diseño de temarios, prácticas, rúbricas, cuestionarios, proyectos y documentación para módulos de desarrollo web, bases de datos y sistemas de gestión empresarial.',
-      en: 'Materials published in Notion: design of course units, practical exercises, rubrics, quizzes, projects and documentation for web development, databases and enterprise management modules.',
+      es: 'Colección de recursos docentes en Notion: temarios, prácticas, rúbricas, cuestionarios, proyectos y documentación para módulos de desarrollo web, bases de datos y sistemas de gestión empresarial.',
+      en: 'Collection of teaching resources in Notion: course units, practical exercises, rubrics, quizzes, projects and documentation for web development, databases and enterprise management modules.',
     },
   },
   {
