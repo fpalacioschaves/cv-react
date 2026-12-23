@@ -86,7 +86,7 @@ export default function App() {
         const data = await res.json()
 
         const mapped = data
-          .filter((repo) => !FEATURED_REPO_NAMES.has(repo.name) && !repo.fork && !repo.archived && repo.name !== GITHUB_USERNAME)
+          .filter((repo) => !FEATURED_REPO_NAMES.has(repo.name) && !/^(bancalia|safa[-_ ]?twin)([-_].*)?$/i.test(repo.name) && !repo.fork && !repo.archived && repo.name !== GITHUB_USERNAME)
           .slice(0, 4)
           .map((repo) => ({
             id: repo.id,
