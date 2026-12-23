@@ -14,7 +14,7 @@ export function EducationSection({ t, styles, lang, education }) {
           <h3>{group.title}</h3>
           <div className="cv-offers-grid" style={{ ...styles.offersColumns, gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 420px), 1fr))' }}>
             {group.items.map((item, index) => (
-              <article className="cv-offer-card cv-reveal-card" style={styles.quickFact} key={item.title.es}>
+              <article className="cv-offer-card" style={styles.quickFact} key={item.title.es}>
                 <span className="cv-offer-index">{String(index + 1).padStart(2, '0')}</span><div style={styles.offersTitle}>{item.title[lang]}</div>
                 <ul style={styles.offersList}><li>{item.center[lang]} {item.extra || ''}</li></ul>
               </article>
