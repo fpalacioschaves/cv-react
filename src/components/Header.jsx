@@ -23,8 +23,6 @@ export function Header({ t, styles, theme, lang, onToggleTheme, onToggleLang, ch
       {children}
       <header style={styles.header} className="cv-header cv-banner-header">
         <div className="cv-hero-main" style={styles.heroContent}>
-          <p className="cv-hero-kicker">{es ? 'Málaga, España · Matemático · Docente FP TIC · Desarrollador web' : 'Málaga, Spain · Mathematician · IT educator · Web developer'}</p>
-          <h1 className="cv-hero-name" style={styles.name}><span>Francisco</span><span>Palacios Chaves.</span></h1>
           <p style={styles.subtitle} className="cv-hero-headline">{t.headline}</p>
           <p className="cv-hero-promise">{es ? 'Entender. Crear. Enseñar.' : 'Understand. Create. Teach.'}</p>
           <p style={styles.heroSummary} className="cv-hero-summary">{t.heroSummary}</p>
@@ -40,7 +38,9 @@ export function Header({ t, styles, theme, lang, onToggleTheme, onToggleLang, ch
         </div>
         <aside className="cv-hero-side">
           <div className="cv-portrait-frame">
-            {!avatarError ? <img src={import.meta.env.BASE_URL + "banner-0073.jpeg"} onError={() => setAvatarError(true)} alt={es ? 'Retrato con luz de atardecer' : 'Portrait in evening light'} width="5984" height="3989"/> : <div className="cv-avatar-fallback" aria-hidden="true">FP</div>}
+            {!avatarError ? <img src={import.meta.env.BASE_URL + "banner-0073.jpeg"} onError={() => setAvatarError(true)} alt={es ? 'Retrato con luz de atardecer' : 'Portrait in evening light'} width="6096" height="4064"/> : <div className="cv-avatar-fallback" aria-hidden="true">FP</div>}
+          <p className="cv-hero-kicker">{es ? 'Málaga, España · Matemático · Docente FP TIC · Desarrollador web' : 'Málaga, Spain · Mathematician · IT educator · Web developer'}</p>
+          <h1 className="cv-hero-name"><span>Francisco</span><span>Palacios Chaves</span></h1>
           </div>
           <div className="cv-hero-contact-card">
             <div className="cv-contact-location">{t.location}</div>

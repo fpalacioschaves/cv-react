@@ -371,3 +371,18 @@
 .cv-banner-header .cv-portrait-frame {height:auto!important;aspect-ratio:auto!important;max-height:none!important;}
 .cv-banner-header .cv-portrait-frame img {width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important;object-position:center!important;}
 }
+
+@media screen {
+.cv-banner-header .cv-portrait-frame {position:relative!important;container-type:inline-size;}
+.cv-banner-header .cv-portrait-frame .cv-hero-kicker {position:absolute!important;top:5%;left:5%;right:5%;margin:0!important;color:#fff!important;font-size:clamp(10px,1.35cqw,20px)!important;line-height:1.45!important;letter-spacing:.08em!important;text-shadow:0 1px 5px #000;}
+.cv-banner-header .cv-portrait-frame .cv-hero-name {position:absolute!important;bottom:5%;left:5%;right:5%;margin:0!important;color:#fff!important;font-size:clamp(20px,7.1cqw,125px)!important;line-height:1.08!important;letter-spacing:-.025em!important;font-weight:800!important;text-shadow:0 2px 8px #000;}
+.cv-banner-header .cv-portrait-frame .cv-hero-name span {color:inherit!important;}
+.cv-banner-header .cv-hero-main {display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:40px;align-items:start;}
+.cv-banner-header .cv-hero-headline,.cv-banner-header .cv-hero-promise {grid-column:1;}
+.cv-banner-header .cv-hero-summary {grid-column:2;grid-row:1 / span 2;}
+.cv-banner-header .cv-hero-actions,.cv-banner-header .cv-hero-social {grid-column:2;}
+}
+@media screen and (max-width:720px) {
+.cv-banner-header .cv-hero-main {display:block!important;}
+.cv-banner-header .cv-portrait-frame .cv-hero-kicker {font-size:clamp(9px,2.4cqw,14px)!important;}
+}
