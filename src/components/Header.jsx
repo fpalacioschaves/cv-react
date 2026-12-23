@@ -30,7 +30,7 @@ export function Header({ t, styles, theme, lang, onToggleTheme, onToggleLang, ch
             <a href="#docencia" className="cv-primary-action">{es ? 'Ver trayectoria' : 'Explore experience'} <span aria-hidden="true">↗</span></a>
             <a href="#contacto" className="cv-text-action">{es ? 'Hablemos' : 'Let’s talk'} <span aria-hidden="true">→</span></a>
           </div>
-          <div className="cv-hero-social">
+          <div className="cv-hero-social"><a className="cv-print-web" href="https://fpalacioschaves.github.io/cv-react/">CV web</a>
             <a href={GITHUB_PROFILE_URL} target="_blank" rel="noreferrer">GitHub ↗</a>
             <a href={LINKEDIN_URL} target="_blank" rel="noreferrer">LinkedIn ↗</a>
             <button type="button" onClick={print}>{es ? 'CV en PDF ↓' : 'PDF résumé ↓'}</button>
