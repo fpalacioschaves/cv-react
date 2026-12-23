@@ -14,12 +14,12 @@ export const teachingExperience = [
       es: [
         'Docencia en los ciclos formativos de Desarrollo de Aplicaciones Multiplataforma (DAM) y Desarrollo de Aplicaciones Web (DAW) desde principio de curso.',
         'Profesor de Lenguaje de Marcas, Programación y Entornos de Desarrollo.',
-        'Colaboración en la creación de contenidos de Sistemas Microinformáticos y Redes (SMR) para el curso siguiente.',
+        'Desarrollo de temarios de SMR: Aplicaciones Ofimáticas, Seguridad Informática, Montaje y Mantenimiento de Equipos y Sistemas Operativos Monopuesto.',
       ],
       en: [
         'Teaching on the Cross-Platform Application Development (DAM) and Web Application Development (DAW) vocational training programmes since the start of the academic year.',
         'Teaching Markup Languages, Programming and Development Environments.',
-        'Contributing to the creation of Microcomputer Systems and Networks (SMR) content for the next academic year.',
+        'Development of SMR course materials: Office Applications, IT Security, Computer Assembly and Maintenance, and Single-User Operating Systems.',
       ],
     },
   },

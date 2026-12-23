@@ -2,9 +2,9 @@ export const TEXT = {
   es: {
     chip: 'Currículum Vitae interactivo',
     headline:
-      'Docente FP TIC en DAM/DAW · Desarrollador web full stack · Tecnología educativa y datos',
+      'Docente de informática y desarrollador de software',
     heroSummary:
-      'Diseño formación técnica, materiales didácticos y soluciones web que conectan aula, código y problemas reales.',
+      'Licenciado en Matemáticas, especialidad en Estadística. Conecto la docencia técnica con el desarrollo de aplicaciones y actualmente amplío mi formación en inteligencia artificial.',
     badge: 'Disponible para docencia FP, formación técnica, proyectos web y herramientas educativas',
     profileTitle: 'Perfil profesional',
     profileP1:
@@ -26,7 +26,7 @@ export const TEXT = {
     softTitle: 'Competencias personales',
     techTitle: 'Tecnologías',
     langsTitle: 'Idiomas',
-    lastUpdate: 'Última actualización: julio de 2026',
+    lastUpdate: 'Última actualización: diciembre de 2026',
     spaVersion: 'SPA desarrollada con React y Vite.',
     footerName: 'Francisco Palacios Chaves',
     footerRole: 'Docente FP TIC · Desarrollador web',
@@ -74,9 +74,9 @@ export const TEXT = {
   en: {
     chip: 'Interactive résumé',
     headline:
-      'Vocational IT teacher for DAM/DAW · Full-stack web developer · Educational technology and data',
+      'Vocational IT teacher and software developer',
     heroSummary:
-      'I design technical training, learning materials and web solutions that connect the classroom, code and real-world problems.',
+      'Mathematics graduate specialising in Statistics. I connect technical teaching with software development and am currently pursuing further education in artificial intelligence.',
     badge: 'Available for vocational teaching, technical training, web projects and educational tools',
     profileTitle: 'Professional profile',
     profileP1:
@@ -98,7 +98,7 @@ export const TEXT = {
     softTitle: 'Soft skills',
     techTitle: 'Technologies',
     langsTitle: 'Languages',
-    lastUpdate: 'Last update: July 2026',
+    lastUpdate: 'Last update: December 2026',
     spaVersion: 'SPA built with React and Vite.',
     footerName: 'Francisco Palacios Chaves',
     footerRole: 'Vocational IT teacher · Web developer',

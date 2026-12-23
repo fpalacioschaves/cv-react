@@ -1,5 +1,9 @@
 export const education = [
   {
+    title: { es: 'Máster en Inteligencia Artificial', en: 'Master’s in Artificial Intelligence' },
+    center: { es: 'UTAMED · En curso', en: 'UTAMED · In progress' },
+  },
+  {
     title: {
       es: 'Licenciado en Matemáticas · Especialidad en Estadística',
       en: 'Degree in Mathematics · Specialisation in Statistics',

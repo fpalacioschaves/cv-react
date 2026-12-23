@@ -8,6 +8,7 @@ import './accessibility.css'
 import './visual-polish.css'
 import './print.css'
 import './print-fixes.css'
+import './redesign.css'
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>

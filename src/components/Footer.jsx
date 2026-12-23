@@ -2,7 +2,7 @@ import { CONTACT_EMAIL, GITHUB_PROFILE_URL, LINKEDIN_URL } from '../config'
 
 export function Footer({ t, styles }) {
   return (
-    <footer style={styles.footer} className="cv-footer-card cv-reveal">
+    <footer className="cv-footer-card">
       <div className="cv-footer-main">
         <div>
           <strong className="cv-footer-name">{t.footerName || 'Francisco Palacios Chaves'}</strong>

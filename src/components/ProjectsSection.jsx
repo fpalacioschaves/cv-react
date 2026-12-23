@@ -11,6 +11,7 @@ function ProjectCard({ project, styles, lang, label, featured = false }) {
   const eyebrow = getLocalizedValue(project.eyebrow, lang)
   const linkLabel = project.linkLabel?.[lang] || label
   const linkIcon = project.linkIcon || '🔗'
+  const visual = ['safa-twin', 'tutor_utamed', 'teaching-materials', 'cv-react'].includes(project.id)
 
   return (
     <article
@@ -21,6 +22,13 @@ function ProjectCard({ project, styles, lang, label, featured = false }) {
           : 'cv-project-card cv-reveal-card'
       }
     >
+      {visual && (
+        <div className={`cv-project-visual ${project.id === 'tutor_utamed' || project.id === 'cv-react' ? 'cv-project-visual--warm' : ''}`} aria-hidden="true">
+          <small>{project.language}</small>
+          <strong>{title}</strong>
+          <span>{project.tags?.slice(0, 3).join(' · ')}</span>
+        </div>
+      )}
       <div style={styles.projectTitleRow} className="cv-project-title-row">
         <div>
           {featured && (

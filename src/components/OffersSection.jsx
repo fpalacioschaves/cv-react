@@ -60,15 +60,15 @@ export function OffersSection({ offersText, styles }) {
         </aside>
       )}
 
-      <div
+      <div className="cv-offers-grid"
         style={{
           ...styles.offersColumns,
           gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 420px), 1fr))',
         }}
       >
-        {cards.map((card) => (
+        {cards.map((card, index) => (
           <article key={card.title} style={styles.quickFact} className="cv-offer-card cv-reveal-card">
-            <div style={styles.offersTitle}>{card.title}</div>
+            <span className="cv-offer-index">0{index + 1}</span><div style={styles.offersTitle}>{card.title}</div>
             <ul style={styles.offersList}>
               {card.points.map((point) => (
                 <li key={point}>{point}</li>

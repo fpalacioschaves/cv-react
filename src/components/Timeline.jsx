@@ -67,30 +67,12 @@ export function Timeline({ items, styles, lang }) {
             >
               <div style={styles.period} className="cv-timeline-period">
                 {period}
-                {isCurrent && (
-                  <span
-                    style={{
-                      marginLeft: '0.55rem',
-                      padding: '0.12rem 0.48rem',
-                      borderRadius: '999px',
-                      border: '1px solid rgba(37, 99, 235, 0.38)',
-                      background: 'rgba(37, 99, 235, 0.12)',
-                      color: '#60a5fa',
-                      fontSize: '0.66rem',
-                      letterSpacing: '0.08em',
-                      whiteSpace: 'nowrap',
-                    }}
-                  >
-                    {currentLabel}
-                  </span>
-                )}
+                
               </div>
-              <div style={{ ...styles.role, fontSize: isCurrent ? '1.05rem' : styles.role.fontSize }}>
-                {item.role[lang]}
-              </div>
-              <div style={styles.org} className="cv-timeline-org">
-                {item.org} · {item.location[lang]}
-              </div>
+              <div className="cv-timeline-description">
+              <div className="cv-timeline-org">{item.org}</div>
+              <div className="cv-timeline-role">{item.role[lang]}</div>
+              <div className="cv-timeline-location">{item.location[lang]}</div>
               <ul style={styles.bullets} className="cv-timeline-bullets">
                 {item.bullets[lang].map((bullet) => (
                   <li key={bullet} style={styles.bulletItem}>
@@ -98,6 +80,7 @@ export function Timeline({ items, styles, lang }) {
                   </li>
                 ))}
               </ul>
+              </div>
             </div>
           </article>
         )
