@@ -41,7 +41,7 @@ export function Header({ t, styles, theme, lang, onToggleTheme, onToggleLang, ch
           <div className="cv-portrait-frame">
             {!avatarError ? <img src={import.meta.env.BASE_URL + "banner-0073.jpeg"} onError={() => setAvatarError(true)} alt={es ? 'Retrato con luz de atardecer' : 'Portrait in evening light'} width="6096" height="4064"/> : <div className="cv-avatar-fallback" aria-hidden="true">FP</div>}
           <p className="cv-hero-kicker">{es ? 'Málaga, España · Matemático · Docente FP TIC · Desarrollador web' : 'Málaga, Spain · Mathematician · IT educator · Web developer'}</p>
-          <h1 className="cv-hero-name"><span>Francisco</span><span>Palacios Chaves</span></h1>
+          <h1 className="cv-hero-name"><span>Francisco Palacios</span><span>Chaves</span></h1>
           </div>
           <div className="cv-hero-contact-card">
             <div className="cv-contact-location">{t.location}</div>
