@@ -366,3 +366,8 @@
 .cv-banner-header .cv-hero-name span+span::before {content:" ";}
 .cv-banner-header .cv-hero-name {font-size:clamp(42px,8vw,120px)!important;}
 }
+
+@media screen {
+.cv-banner-header .cv-portrait-frame {height:auto!important;aspect-ratio:auto!important;max-height:none!important;}
+.cv-banner-header .cv-portrait-frame img {width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important;object-position:center!important;}
+}
