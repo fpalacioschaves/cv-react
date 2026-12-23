@@ -324,3 +324,18 @@
 }
 @media screen and (max-width:900px) {.cv-credential-grid {grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media screen and (max-width:600px) {.cv-credential-grid {grid-template-columns:1fr;}}
+
+@media screen {
+.cv-navigation {background:#fff!important;box-shadow:0 0 0 100vmax #fff!important;clip-path:inset(0 -100vmax);color:#151515!important;}
+.cv-navigation button {color:#151515!important;}
+.cv-navigation button[aria-current="location"] {color:#151515!important;box-shadow:inset 0 -3px #151515!important;}
+.cv-navigation nav {background:transparent!important;}
+.cv-credential-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}
+.cv-credential {border:1px solid var(--line);background:var(--white);padding:32px;gap:12px;}
+.cv-credential h4 {font-size:clamp(24px,3vw,40px)!important;line-height:1.15!important;letter-spacing:normal!important;}
+.cv-credential-center {font-size:16px!important;line-height:1.5!important;}
+.cv-credential-group h3 {margin-top:32px!important;}
+.cv-cognalia-grid {margin-top:32px;}
+.cv-cognalia>a {margin-right:24px;}
+}
+@media screen and (max-width:720px) {.cv-credential-grid {grid-template-columns:1fr;}}
