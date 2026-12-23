@@ -391,3 +391,16 @@
 .cv-banner-header .cv-portrait-frame .cv-hero-name span+span::before {content:none!important;}
 .cv-banner-header .cv-portrait-frame .cv-hero-name {font-size:clamp(20px,7.1cqw,125px)!important;line-height:1.04!important;}
 }
+@media screen {
+.cv-banner-header .cv-hero-main {display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:clamp(24px,5vw,80px)!important;align-items:start!important;padding:clamp(24px,4vw,56px) 0!important;}
+.cv-intro-statement,.cv-intro-details {display:flex;flex-direction:column;align-items:flex-start;gap:18px;min-width:0;}
+.cv-banner-header .cv-hero-headline {font-size:clamp(17px,1.5vw,23px)!important;line-height:1.4!important;margin:0!important;}
+.cv-banner-header .cv-hero-promise {font-size:clamp(32px,4vw,64px)!important;line-height:1.12!important;margin:0!important;}
+.cv-banner-header .cv-hero-summary {font-size:clamp(16px,1.3vw,20px)!important;line-height:1.65!important;margin:0!important;max-width:65ch!important;}
+.cv-banner-header .cv-hero-actions,.cv-banner-header .cv-hero-social {margin:0!important;gap:8px!important;}
+.cv-banner-header .cv-hero-social {padding-top:12px;border-top:1px solid var(--line);width:100%;}
+.cv-banner-header .cv-hero-social a,.cv-banner-header .cv-hero-social button {border:0!important;padding:6px 12px 6px 0!important;}
+}
+@media screen and (max-width:720px) {
+.cv-banner-header .cv-hero-main {grid-template-columns:1fr!important;gap:24px!important;}
+}
