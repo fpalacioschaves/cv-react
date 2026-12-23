@@ -204,3 +204,23 @@
 .cv-project-visual {min-height:200px;}
 }
 @media print {.cv-story-strip {display:none!important;}}
+
+/* Keep organic decoration separate from readable project content. */
+@media screen {
+  .cv-project-visual,
+  .cv-project-card:nth-child(even) .cv-project-visual {
+    border-radius: 18px !important;
+    padding: clamp(24px, 3vw, 42px) !important;
+    isolation: isolate;
+  }
+  .cv-project-visual::after { z-index: -1; opacity: .09; }
+  .cv-project-visual small,
+  .cv-project-visual strong,
+  .cv-project-visual span {
+    position: relative;
+    overflow-wrap: anywhere;
+    max-width: 100%;
+  }
+  .cv-project-visual strong { font-size: clamp(28px, 4vw, 60px); }
+  .cv-portrait-frame { border-radius: 24px 24px 90px 24px; }
+}
