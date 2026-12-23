@@ -1,4 +1,3 @@
-import { bannerPhoto } from '../data/banner'
 import { useState } from 'react'
 import {
   CONTACT_EMAIL, CONTACT_PHONE_DISPLAY, CONTACT_PHONE_LINK,
@@ -41,7 +40,7 @@ export function Header({ t, styles, theme, lang, onToggleTheme, onToggleLang, ch
         </div>
         <aside className="cv-hero-side">
           <div className="cv-portrait-frame">
-            {!avatarError ? <img src={bannerPhoto} onError={() => setAvatarError(true)} alt={es ? 'Retrato en blanco y negro' : 'Black and white portrait'} width="1504" height="1002"/> : <div className="cv-avatar-fallback" aria-hidden="true">FP</div>}
+            {!avatarError ? <img src={import.meta.env.BASE_URL + "banner-original.jpeg"} onError={() => setAvatarError(true)} alt={es ? 'Retrato en blanco y negro' : 'Black and white portrait'} width="5984" height="3989"/> : <div className="cv-avatar-fallback" aria-hidden="true">FP</div>}
           </div>
           <div className="cv-hero-contact-card">
             <div className="cv-contact-location">{t.location}</div>
