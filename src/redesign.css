@@ -353,3 +353,16 @@
     pointer-events:none;
   }
 }
+
+@media screen {
+.cv-banner-header {display:flex!important;flex-direction:column!important;gap:24px!important;padding-top:24px!important;}
+.cv-banner-header .cv-hero-side {order:-1!important;width:100%!important;display:block!important;}
+.cv-banner-header .cv-portrait-frame {width:100%!important;max-width:none!important;height:clamp(280px,48vw,650px)!important;aspect-ratio:auto!important;border-radius:0!important;overflow:hidden!important;background:#0c0c0c!important;box-shadow:none!important;border:0!important;}
+.cv-banner-header .cv-portrait-frame img {display:block!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:50% 43%!important;border-radius:0!important;filter:none!important;}
+.cv-banner-header .cv-portrait-frame::before,.cv-banner-header .cv-portrait-frame::after {display:none!important;}
+.cv-banner-header .cv-hero-contact-card {display:none!important;}
+.cv-banner-header .cv-hero-main {display:block!important;width:100%!important;max-width:none!important;}
+.cv-banner-header .cv-hero-name span {display:inline!important;}
+.cv-banner-header .cv-hero-name span+span::before {content:" ";}
+.cv-banner-header .cv-hero-name {font-size:clamp(42px,8vw,120px)!important;}
+}
