@@ -21,7 +21,7 @@ export function Header({ t, styles, theme, lang, onToggleTheme, onToggleLang, ch
         </div>
       </div>
       {children}
-      <header style={styles.header} className="cv-header">
+      <header style={styles.header} className="cv-header cv-banner-header">
         <div className="cv-hero-main" style={styles.heroContent}>
           <p className="cv-hero-kicker">{es ? 'Málaga, España · Matemático · Docente FP TIC · Desarrollador web' : 'Málaga, Spain · Mathematician · IT educator · Web developer'}</p>
           <h1 className="cv-hero-name" style={styles.name}><span>Francisco</span><span>Palacios Chaves.</span></h1>
@@ -40,7 +40,7 @@ export function Header({ t, styles, theme, lang, onToggleTheme, onToggleLang, ch
         </div>
         <aside className="cv-hero-side">
           <div className="cv-portrait-frame">
-            {!avatarError ? <img src={`${import.meta.env.BASE_URL}profile-photo.jpg`} onError={() => setAvatarError(true)} alt={es ? 'Francisco Palacios sentado en una escalera' : 'Francisco Palacios sitting on steps'} width="960" height="640"/> : <div className="cv-avatar-fallback" aria-hidden="true">FP</div>}
+            {!avatarError ? <img src={`${import.meta.env.BASE_URL}040123_0070.webp`} onError={() => setAvatarError(true)} alt={es ? 'Retrato en blanco y negro' : 'Black and white portrait'} width="1504" height="1002"/> : <div className="cv-avatar-fallback" aria-hidden="true">FP</div>}
           </div>
           <div className="cv-hero-contact-card">
             <div className="cv-contact-location">{t.location}</div>
