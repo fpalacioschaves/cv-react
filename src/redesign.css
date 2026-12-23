@@ -152,3 +152,55 @@
   .cv-timeline-description {display:block;}
   .cv-header .cv-hero-name span {color:#111!important;}
 }
+
+/* Editorial direction: ink, lilac and warm paper. */
+@media screen {
+.cv-app {--paper:#f4efe6;--white:#fffaf2;--ink:#25221f;--muted:#514b45;--teal:#7046a0;--link:#65408f;--orange:#c8b3ed;--sea:#e4d9f3;--line:#c8bfb2;--warm:#d8c6ad;}
+.cv-app[data-theme="dark"] {--paper:#242120;--white:#302b29;--ink:#f4efe6;--muted:#d0c7bb;--teal:#d1b6ff;--link:#d1b6ff;--orange:#b49bdc;--sea:#41334e;--line:#655b55;--warm:#514437;}
+.cv-layout {max-width:1600px!important;padding-inline:clamp(20px,5vw,90px)!important;}
+.cv-header {display:grid!important;grid-template-columns:repeat(12,minmax(0,1fr))!important;gap:0 18px!important;align-items:start!important;padding:clamp(32px,5vw,80px) 0 42px!important;}
+.cv-hero-main {display:contents!important;}
+.cv-hero-kicker {grid-column:1/-1;letter-spacing:.13em!important;text-transform:uppercase!important;}
+.cv-hero-name {grid-column:1/-1;max-width:none!important;font-size:clamp(48px,10.4vw,166px)!important;line-height:.83!important;letter-spacing:-.085em!important;font-weight:900!important;margin:12px 0 42px!important;position:relative;z-index:2;}
+.cv-hero-name span {display:block;color:var(--ink);}
+.cv-hero-name span:last-child {color:var(--link);}
+.cv-hero-side {grid-column:1/8;grid-row:3/8;max-width:none;width:100%;margin:0;gap:12px!important;}
+.cv-portrait-frame {max-width:none;aspect-ratio:3/2;border-radius:48% 48% 6px 6px;overflow:hidden;}
+.cv-portrait-frame::before {display:none;}
+.cv-portrait-frame img {border-radius:inherit;object-position:center;}
+.cv-hero-headline,.cv-hero-promise,.cv-hero-summary,.cv-hero-actions,.cv-hero-social {grid-column:8/-1;}
+.cv-hero-headline {font-size:clamp(18px,2vw,30px)!important;margin:20px 0 14px!important;}
+.cv-hero-promise {font-family:Georgia,serif;font-weight:400!important;font-style:italic;font-size:clamp(30px,4vw,65px)!important;line-height:1.04!important;}
+.cv-hero-summary {margin:14px 0!important;}
+.cv-primary-action,.cv-header-controls button:last-child,#contacto form button {background:var(--link)!important;color:var(--paper)!important;border-color:var(--link)!important;border-radius:100px!important;}
+.cv-story-strip {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--line);margin:0 0 55px;}
+.cv-story-strip a {display:grid;gap:15px;position:relative;padding:26px 18px;color:var(--ink);text-decoration:none;border-right:1px solid var(--line);}
+.cv-story-strip a:last-child {border:0;}
+.cv-story-strip a:hover {background:var(--sea);}
+.cv-story-strip small {font-size:12px;letter-spacing:.1em;text-transform:uppercase;}
+.cv-story-strip strong {font-size:clamp(22px,3.3vw,54px);letter-spacing:-.06em;line-height:1;}
+.cv-story-strip a>span {position:absolute;right:12px;top:20px;color:var(--link);}
+.cv-layout main > section {padding-block:clamp(65px,10vw,150px)!important;}
+.cv-layout main > section h2 {font-size:clamp(38px,7vw,104px)!important;line-height:.96!important;letter-spacing:-.07em!important;margin-bottom:45px!important;overflow-wrap:anywhere;}
+#perfil .cv-profile-text p:first-child {font-family:Georgia,serif;font-size:clamp(24px,3vw,44px)!important;font-weight:400;line-height:1.25!important;}
+#docencia {background:var(--sea);box-shadow:0 0 0 100vmax var(--sea);clip-path:inset(0 -100vmax);}
+#programacion {background:var(--paper);}
+#docencia .cv-timeline-period,#programacion .cv-timeline-period {font-family:Georgia,serif;font-size:clamp(18px,2vw,32px)!important;}
+.cv-project-visual {min-height:300px;border-radius:48% 48% 4px 4px;padding:45px 28px 25px;}
+.cv-project-card:nth-child(even) .cv-project-visual {border-radius:4px 4px 48% 48%;}
+.cv-project-visual strong {font-size:clamp(30px,5vw,76px);}
+.cv-project-card {padding-block:40px!important;}
+.cv-footer-card {border-radius:0!important;}
+}
+@media screen and (max-width:720px) {
+.cv-header {display:flex!important;flex-direction:column;gap:12px!important;}
+.cv-hero-main {display:contents!important;}
+.cv-hero-name {font-size:clamp(38px,10vw,76px)!important;margin-bottom:15px!important;}
+.cv-hero-side {order:0;}
+.cv-hero-headline,.cv-hero-promise,.cv-hero-summary,.cv-hero-actions,.cv-hero-social {order:1;}
+.cv-story-strip {grid-template-columns:1fr;}
+.cv-story-strip a {border-right:0;border-bottom:1px solid var(--line);}
+.cv-story-strip a:last-child {border:0;}
+.cv-project-visual {min-height:200px;}
+}
+@media print {.cv-story-strip {display:none!important;}}
