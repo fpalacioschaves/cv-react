@@ -23,8 +23,8 @@ export function Header({ t, styles, theme, lang, onToggleTheme, onToggleLang, ch
       {children}
       <header style={styles.header} className="cv-header cv-banner-header">
         <div className="cv-hero-main" style={styles.heroContent}>
-          <div className="cv-intro-statement"><p style={styles.subtitle} className="cv-hero-headline">{t.headline}</p>
-          <p className="cv-hero-promise">{es ? 'Entender. Crear. Enseñar.' : 'Understand. Create. Teach.'}</p></div>
+          <div className="cv-intro-statement"><p className="cv-hero-promise">{es ? 'Entender. Crear. Enseñar.' : 'Understand. Create. Teach.'}</p>
+          <p style={styles.subtitle} className="cv-hero-headline">{t.headline}</p></div>
           <div className="cv-intro-details"><p style={styles.heroSummary} className="cv-hero-summary">{t.heroSummary}</p>
           <div className="cv-hero-actions" style={styles.heroActions}>
             <a href="#docencia" className="cv-primary-action">{es ? 'Ver trayectoria' : 'Explore experience'} <span aria-hidden="true">↗</span></a>
