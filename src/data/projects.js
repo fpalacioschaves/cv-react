@@ -20,6 +20,18 @@ export const featuredProjects = [
     },
   },
   {
+    id: 'tutor_utamed',
+    name: 'Tutor UTAMED',
+    url: 'https://github.com/fpalacioschaves/tutor_utamed',
+    language: 'JavaScript',
+    tags: ['Node.js', 'Express', 'Prisma', 'MySQL'],
+    eyebrow: { es: 'Herramienta educativa', en: 'Educational tool' },
+    description: {
+      es: 'Aplicación de seguimiento académico: calendario de sesiones, asistencia y registro de ausencias justificadas, cronología y resúmenes individuales del alumnado.',
+      en: 'Academic tracking application: session calendar, attendance and excused absences, student timelines and individual summaries.',
+    },
+  },
+  {
     id: 'teaching-materials',
     name: {
       es: 'Materiales docentes DAM/DAW',

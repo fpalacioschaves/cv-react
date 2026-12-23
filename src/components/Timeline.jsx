@@ -85,6 +85,7 @@ export function Timeline({ items, styles, lang }) {
                   </span>
                 )}
               </div>
+              <div className="cv-timeline-description">
               <div style={{ ...styles.role, fontSize: isCurrent ? '1.05rem' : styles.role.fontSize }}>
                 {item.role[lang]}
               </div>
@@ -98,6 +99,7 @@ export function Timeline({ items, styles, lang }) {
                   </li>
                 ))}
               </ul>
+              </div>
             </div>
           </article>
         )

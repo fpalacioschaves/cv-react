@@ -13,6 +13,7 @@ export function Navbar({
     <button
       key={link.id}
       type="button"
+      aria-current={activeSection === link.id ? 'location' : undefined}
       onClick={() => onNavClick(link.id)}
       style={{
         ...styles.navLink,
@@ -26,6 +27,7 @@ export function Navbar({
 
   return (
     <div
+      className="cv-navigation"
       style={{
         ...styles.navBar,
         ...(scrolled ? styles.navBarScrolled : null),
@@ -41,6 +43,7 @@ export function Navbar({
           <button
             type="button"
             onClick={onToggleNav}
+            aria-expanded={navOpen}
             style={styles.navToggleButton}
             aria-label={
               navOpen
@@ -55,11 +58,11 @@ export function Navbar({
             {navOpen ? '✕' : '☰'}
           </button>
         ) : (
-          <nav style={styles.nav}>{navButtons}</nav>
+          <nav aria-label={lang === 'es' ? 'Secciones' : 'Sections'} style={styles.nav}>{navButtons}</nav>
         )}
       </div>
 
-      {isMobile && navOpen && <nav style={styles.navMobile}>{navButtons}</nav>}
+      {isMobile && navOpen && <nav aria-label={lang === 'es' ? 'Secciones' : 'Sections'} style={styles.navMobile}>{navButtons}</nav>}
     </div>
   )
 }

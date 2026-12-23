@@ -4,16 +4,16 @@ export function createStyles(theme) {
   const colors = {
     pageBg: isDark
       ? 'radial-gradient(circle at top left, #1e293b 0, #020617 42%, #000 100%)'
-      : 'radial-gradient(circle at top left, #dbeafe 0, #f8fafc 38%, #e5e7eb 100%)',
+      : '#fff9ef',
     panelBg: isDark ? 'rgba(15, 23, 42, 0.82)' : 'rgba(255,255,255,0.96)',
     panelStrong: isDark ? 'rgba(15, 23, 42, 0.96)' : 'rgba(255,255,255,0.98)',
-    text: isDark ? '#e5e7eb' : '#111827',
-    muted: isDark ? '#9ca3af' : '#4b5563',
-    subtle: isDark ? '#64748b' : '#6b7280',
-    border: isDark ? 'rgba(51, 65, 85, 0.95)' : 'rgba(209,213,219,1)',
-    accent: isDark ? '#60a5fa' : '#2563eb',
-    accentSoft: isDark ? 'rgba(37,99,235,0.26)' : 'rgba(37,99,235,0.10)',
-    accentBorder: isDark ? 'rgba(96,165,250,0.9)' : 'rgba(37,99,235,0.75)',
+    text: isDark ? '#e5e7eb' : '#173b48',
+    muted: isDark ? '#9ca3af' : '#44646c',
+    subtle: isDark ? '#64748b' : '#44646c',
+    border: isDark ? 'rgba(51, 65, 85, 0.95)' : 'rgba(201,220,215,1)',
+    accent: isDark ? '#60a5fa' : '#008d9b',
+    accentSoft: isDark ? 'rgba(0,141,155,0.26)' : 'rgba(0,141,155,0.10)',
+    accentBorder: isDark ? 'rgba(0,141,155,0.9)' : 'rgba(0,141,155,0.75)',
     okBg: isDark ? 'rgba(6, 95, 70, 0.72)' : 'rgba(16,185,129,0.12)',
     okBorder: isDark ? 'rgba(16, 185, 129, 0.72)' : 'rgba(16,185,129,0.9)',
   }
@@ -71,7 +71,7 @@ export function createStyles(theme) {
     toggleButtonActive: {
       background: colors.accentSoft,
       borderColor: colors.accentBorder,
-      color: isDark ? '#bfdbfe' : '#1d4ed8',
+      color: isDark ? '#bfdbfe' : '#006f78',
     },
     pdfButton: {
       borderRadius: '999px',
@@ -79,7 +79,7 @@ export function createStyles(theme) {
       padding: '0.4rem 0.9rem',
       fontSize: '0.8rem',
       background: colors.accentSoft,
-      color: isDark ? '#bfdbfe' : '#1d4ed8',
+      color: isDark ? '#bfdbfe' : '#006f78',
       cursor: 'pointer',
       display: 'inline-flex',
       alignItems: 'center',
@@ -145,7 +145,7 @@ export function createStyles(theme) {
       borderRadius: '999px',
       border: `1px solid ${colors.accentBorder}`,
       padding: '0.55rem 1rem',
-      background: isDark ? 'rgba(37,99,235,0.45)' : 'rgba(37,99,235,0.95)',
+      background: isDark ? 'rgba(0,141,155,0.45)' : 'rgba(0,141,155,0.95)',
       color: '#ffffff',
       textDecoration: 'none',
       fontSize: '0.88rem',
@@ -188,12 +188,12 @@ export function createStyles(theme) {
       lineHeight: 1.45,
     },
     contactLink: {
-      color: isDark ? '#bfdbfe' : '#1d4ed8',
+      color: isDark ? '#bfdbfe' : '#006f78',
       textDecoration: 'none',
       overflowWrap: 'anywhere',
     },
     contactInlineLink: {
-      color: isDark ? '#bfdbfe' : '#1d4ed8',
+      color: isDark ? '#bfdbfe' : '#006f78',
       textDecoration: 'none',
       fontWeight: 650,
     },
@@ -263,7 +263,7 @@ export function createStyles(theme) {
       borderRadius: '999px',
       border: '1px solid transparent',
       background: colors.accentSoft,
-      color: isDark ? '#dbeafe' : '#1d4ed8',
+      color: isDark ? '#dbeafe' : '#006f78',
       cursor: 'pointer',
       transition:
         'background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.12s ease',
@@ -276,7 +276,7 @@ export function createStyles(theme) {
     navLinkActive: {
       borderColor: colors.accentBorder,
       background: colors.accentSoft,
-      color: isDark ? '#bfdbfe' : '#1d4ed8',
+      color: isDark ? '#bfdbfe' : '#006f78',
       transform: 'translateY(-1px)',
       fontWeight: 700,
     },
@@ -392,9 +392,9 @@ export function createStyles(theme) {
       height: '11px',
       borderRadius: '999px',
       background: colors.accent,
-      border: `2px solid ${isDark ? '#1d4ed8' : '#bfdbfe'}`,
+      border: `2px solid ${isDark ? '#006f78' : '#bfdbfe'}`,
       boxShadow: isDark
-        ? '0 0 0 3px rgba(37,99,235,0.35)'
+        ? '0 0 0 3px rgba(0,141,155,0.35)'
         : '0 0 0 3px rgba(191,219,254,0.9)',
     },
     timelineLine: {
@@ -486,7 +486,7 @@ export function createStyles(theme) {
       borderRadius: '999px',
       background: colors.accentSoft,
       border: `1px solid ${colors.accentBorder}`,
-      color: isDark ? '#dbeafe' : '#1d4ed8',
+      color: isDark ? '#dbeafe' : '#006f78',
       whiteSpace: 'nowrap',
       fontWeight: 700,
     },
@@ -519,7 +519,7 @@ export function createStyles(theme) {
       padding: '0.25rem 0.62rem',
       border: `1px solid ${colors.accentBorder}`,
       background: colors.accentSoft,
-      color: isDark ? '#93c5fd' : '#2563eb',
+      color: isDark ? '#93c5fd' : '#008d9b',
       display: 'inline-flex',
       alignItems: 'center',
       gap: '0.25rem',
@@ -572,7 +572,7 @@ export function createStyles(theme) {
       borderRadius: '999px',
       background: colors.accentSoft,
       border: `1px solid ${colors.accentBorder}`,
-      color: isDark ? '#dbeafe' : '#1d4ed8',
+      color: isDark ? '#dbeafe' : '#006f78',
       fontWeight: 600,
     },
     contactLayout: {
@@ -631,7 +631,7 @@ export function createStyles(theme) {
       padding: '0.45rem 0.95rem',
       fontSize: '0.86rem',
       background: colors.accentSoft,
-      color: isDark ? '#bfdbfe' : '#1d4ed8',
+      color: isDark ? '#bfdbfe' : '#006f78',
       cursor: 'pointer',
       display: 'inline-flex',
       alignItems: 'center',

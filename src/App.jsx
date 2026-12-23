@@ -26,17 +26,17 @@ import { SkillsSection } from './components/SkillsSection'
 import { ContactSection } from './components/ContactSection'
 import { Footer } from './components/Footer'
 
-const FEATURED_REPO_NAMES = new Set(['cv-react', 'safa-twin'])
+const FEATURED_REPO_NAMES = new Set(featuredProjects.map((project) => project.id))
 
 export default function App() {
   const [theme, setTheme] = useState(() => {
-    if (typeof window === 'undefined') return 'dark'
-    return window.localStorage.getItem('theme') || 'dark'
+    if (typeof window === 'undefined') return 'light'
+    return window.localStorage.getItem('cv-theme-v2') === 'dark' ? 'dark' : 'light'
   })
 
   const [lang, setLang] = useState(() => {
     if (typeof window === 'undefined') return 'es'
-    return window.localStorage.getItem('lang') || 'es'
+    return window.localStorage.getItem('lang') === 'en' ? 'en' : 'es'
   })
 
   const [latestProjects, setLatestProjects] = useState([])
@@ -46,7 +46,7 @@ export default function App() {
   const [navOpen, setNavOpen] = useState(false)
   const [isMobile, setIsMobile] = useState(() => {
     if (typeof window === 'undefined') return false
-    return window.innerWidth < 768
+    return window.innerWidth < 1000
   })
 
   const [contactData, setContactData] = useState({
@@ -63,12 +63,13 @@ export default function App() {
 
   useEffect(() => {
     if (typeof window === 'undefined') return
-    window.localStorage.setItem('theme', theme)
+    window.localStorage.setItem('cv-theme-v2', theme)
   }, [theme])
 
   useEffect(() => {
     if (typeof window === 'undefined') return
     window.localStorage.setItem('lang', lang)
+    document.documentElement.lang = lang
   }, [lang])
 
   useEffect(() => {
@@ -85,7 +86,7 @@ export default function App() {
         const data = await res.json()
 
         const mapped = data
-          .filter((repo) => !FEATURED_REPO_NAMES.has(repo.name))
+          .filter((repo) => !FEATURED_REPO_NAMES.has(repo.name) && !repo.fork && !repo.archived && repo.name !== GITHUB_USERNAME)
           .slice(0, 4)
           .map((repo) => ({
             id: repo.id,
@@ -124,7 +125,7 @@ export default function App() {
     if (typeof window === 'undefined') return
 
     const handleResize = () => {
-      const mobile = window.innerWidth < 768
+      const mobile = window.innerWidth < 1000
       setIsMobile(mobile)
       if (!mobile) setNavOpen(false)
     }
@@ -213,12 +214,12 @@ export default function App() {
     const el = document.getElementById(sectionId)
     if (!el) return
 
-    const navOffset = 96
+    const navOffset = (document.querySelector('.cv-navigation')?.offsetHeight || 64) + 18
     const rect = el.getBoundingClientRect()
     const scrollTop = window.pageYOffset || document.documentElement.scrollTop
     const targetY = rect.top + scrollTop - navOffset
 
-    window.scrollTo({ top: targetY, behavior: 'smooth' })
+    window.scrollTo({ top: targetY, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
     setActiveSection(sectionId)
     if (isMobile) setNavOpen(false)
   }
@@ -272,12 +273,12 @@ export default function App() {
   }
 
   return (
-    <div style={styles.app}>
+    <div style={styles.app} className="cv-app" data-theme={theme}>
       <a className="skip-link" href="#contenido-principal">
         {lang === 'es' ? 'Saltar al contenido' : 'Skip to content'}
       </a>
 
-      <div style={styles.layout}>
+      <div style={styles.layout} className="cv-layout">
         <Header
           t={t}
           styles={styles}
@@ -285,19 +286,19 @@ export default function App() {
           lang={lang}
           onToggleTheme={toggleTheme}
           onToggleLang={toggleLang}
-        />
-
-        <Navbar
-          styles={styles}
-          links={navLinks}
-          activeSection={activeSection}
-          isMobile={isMobile}
-          navOpen={navOpen}
-          onToggleNav={() => setNavOpen((open) => !open)}
-          onNavClick={handleNavClick}
-          lang={lang}
-          scrolled={scrolled}
-        />
+        >
+          <Navbar
+            styles={styles}
+            links={navLinks}
+            activeSection={activeSection}
+            isMobile={isMobile}
+            navOpen={navOpen}
+            onToggleNav={() => setNavOpen((open) => !open)}
+            onNavClick={handleNavClick}
+            lang={lang}
+            scrolled={scrolled}
+          />
+        </Header>
 
         <main id="contenido-principal" tabIndex="-1">
           <ProfileSection t={t} styles={styles} />
@@ -341,7 +342,7 @@ export default function App() {
         {showToTop && (
           <button
             type="button"
-            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+            onClick={() => window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })}
             style={styles.toTopButton}
             aria-label={lang === 'es' ? 'Volver arriba' : 'Back to top'}
           >
