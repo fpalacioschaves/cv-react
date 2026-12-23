@@ -23,19 +23,19 @@ export function Header({ t, styles, theme, lang, onToggleTheme, onToggleLang, ch
       {children}
       <header style={styles.header} className="cv-header">
         <div className="cv-hero-main" style={styles.heroContent}>
-          <p className="cv-hero-kicker">{es ? 'Málaga, España · Profesor DAM / DAW' : 'Málaga, Spain · DAM / DAW teacher'}</p>
+          <p className="cv-hero-kicker">{es ? 'Málaga, España · Matemático · Docente FP TIC · Desarrollador web' : 'Málaga, Spain · Mathematician · IT educator · Web developer'}</p>
           <h1 className="cv-hero-name" style={styles.name}><span>Francisco</span><span>Palacios Chaves.</span></h1>
           <p style={styles.subtitle} className="cv-hero-headline">{t.headline}</p>
           <p className="cv-hero-promise">{es ? 'Entender. Crear. Enseñar.' : 'Understand. Create. Teach.'}</p>
           <p style={styles.heroSummary} className="cv-hero-summary">{t.heroSummary}</p>
           <div className="cv-hero-actions" style={styles.heroActions}>
-            <a href="#proyectos" className="cv-primary-action">{es ? 'Explorar proyectos' : 'Explore projects'} <span aria-hidden="true">↗</span></a>
+            <a href="#docencia" className="cv-primary-action">{es ? 'Ver trayectoria' : 'Explore experience'} <span aria-hidden="true">↗</span></a>
             <a href="#contacto" className="cv-text-action">{es ? 'Hablemos' : 'Let’s talk'} <span aria-hidden="true">→</span></a>
           </div>
           <div className="cv-hero-social">
             <a href={GITHUB_PROFILE_URL} target="_blank" rel="noreferrer">GitHub ↗</a>
             <a href={LINKEDIN_URL} target="_blank" rel="noreferrer">LinkedIn ↗</a>
-            <button type="button" onClick={print}>{t.printCv}</button>
+            <button type="button" onClick={print}>{es ? 'CV en PDF ↓' : 'PDF résumé ↓'}</button>
           </div>
         </div>
         <aside className="cv-hero-side">
