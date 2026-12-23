@@ -242,3 +242,27 @@
 .cv-project-visual,.cv-project-card:nth-child(even) .cv-project-visual {border-radius:12px!important;}
 .cv-project-title-row > span,.cv-project-tags span {background:var(--sea)!important;color:var(--link)!important;}
 }
+
+/* Shared editorial rows: education, expertise and contact. */
+@media screen {
+.cv-education-list,.cv-skill-map,.cv-skill-details {display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:0 clamp(24px,5vw,72px)!important;}
+.cv-education-item,.cv-education-item:nth-child(-n+2),.cv-skill-card,.cv-skill-details>div {grid-column:auto!important;display:block!important;background:transparent!important;border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important;padding:clamp(24px,4vw,48px) 0!important;margin:0!important;}
+.cv-education-item .cv-education-title,.cv-education-item:nth-child(-n+2) .cv-education-title,.cv-skill-card>span:first-child,.cv-skill-details>div>div:first-child,#contacto article>div:first-child,#contacto article>span:first-child,#contacto form>div:first-child {display:block!important;font-size:clamp(24px,3vw,43px)!important;line-height:1.12!important;letter-spacing:-.045em!important;font-weight:800!important;text-transform:none!important;color:var(--ink)!important;margin:0 0 16px!important;overflow-wrap:anywhere;}
+.cv-education-center,.cv-education-extra {font-size:clamp(15px,1.5vw,20px)!important;color:var(--link)!important;}
+.cv-skill-card>span:nth-child(2) {display:block!important;font-size:17px!important;line-height:1.6!important;margin-bottom:20px!important;}
+.cv-skill-pills {gap:8px 16px!important;}
+.cv-skill-pills span {background:transparent!important;border:0!important;border-bottom:1px solid var(--line)!important;border-radius:0!important;font-size:15px!important;padding:5px 0!important;color:var(--link)!important;}
+.cv-skill-details {border:0!important;padding:0!important;}
+.cv-skill-details li {padding:8px 0;border-bottom:1px solid var(--line);}
+#contacto {background:var(--sea);box-shadow:0 0 0 100vmax var(--sea);clip-path:inset(0 -100vmax);}
+#contacto .cv-section-panel>div {gap:clamp(24px,5vw,72px)!important;align-items:start!important;}
+#contacto article,#contacto form {background:transparent!important;border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important;padding:28px 0!important;}
+#contacto form {gap:24px!important;}
+#contacto form label {font-size:15px!important;font-weight:700!important;}
+#contacto form input,#contacto form textarea {border:0!important;border-bottom:1px solid var(--link)!important;border-radius:0!important;background:var(--paper)!important;padding:16px!important;}
+#contacto article a {color:var(--link)!important;overflow-wrap:anywhere;}
+#contacto form button {padding:16px 28px!important;font-size:16px!important;}
+}
+@media screen and (max-width:720px) {
+.cv-education-list,.cv-skill-map,.cv-skill-details,#contacto .cv-section-panel>div {grid-template-columns:1fr!important;}
+}
