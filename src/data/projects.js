@@ -14,14 +14,14 @@ export const featuredProjects = [
   {
     id: 'teaching-materials',
     name: {
-      es: 'Materiales docentes DAM/DAW',
-      en: 'DAM/DAW teaching materials',
+      es: 'Materiales docentes DAM, DAW y SMR',
+      en: 'DAM, DAW and SMR teaching materials',
     },
-    language: 'Notion',
-    tags: ['Programación', 'Bases de datos', 'DES/DEC', 'Lenguajes de Marcas', 'WordPress'],
+    language: 'Documentación docente',
+    tags: ['Programación', 'Bases de datos', 'DES/DEC', 'Lenguajes de Marcas', 'WordPress', 'SMR', 'UTAMED'],
     description: {
-      es: 'Colección de recursos docentes en Notion: temarios, prácticas, rúbricas, cuestionarios, proyectos y documentación para módulos de desarrollo web, bases de datos y sistemas de gestión empresarial.',
-      en: 'Collection of teaching resources in Notion: course units, practical exercises, rubrics, quizzes, projects and documentation for web development, databases and enterprise management modules.',
+      es: 'Colección de recursos docentes en Notion: temarios, prácticas, rúbricas, cuestionarios, proyectos y documentación para módulos de desarrollo web, bases de datos y sistemas de gestión empresarial. Además, elaboración de temarios para UTAMED del ciclo de Sistemas Microinformáticos y Redes (SMR): Aplicaciones Ofimáticas, Seguridad Informática, Montaje y Mantenimiento de Equipos y Sistemas Operativos Monopuesto.',
+      en: 'Collection of teaching resources in Notion: course units, practical exercises, rubrics, quizzes, projects and documentation for web development, databases and enterprise management modules. Also, course materials authored for UTAMED in Microcomputer Systems and Networks (SMR): Office Applications, IT Security, Computer Assembly and Maintenance, and Single-User Operating Systems.',
     },
   },
   {
