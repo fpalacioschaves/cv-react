@@ -326,9 +326,22 @@ export default function App() {
           />
           <section id="cognalia" className="cv-cognalia">
             <h2>Cognalia.</h2>
-            <p className="cv-cognalia-lead">{lang === 'es' ? 'Formación y tecnología al servicio del aprendizaje.' : 'Training and technology in the service of learning.'}</p>
-            <p>{lang === 'es' ? 'Una iniciativa centrada en la formación y el desarrollo de competencias profesionales.' : 'An initiative focused on training and professional skills development.'}</p>
-            <a href="https://cognalia.es/" target="_blank" rel="noreferrer">{lang === 'es' ? 'Conocer Cognalia' : 'Explore Cognalia'} ↗</a>
+            <p style={styles.paragraph}>{lang === 'es' ? 'Proyecto educativo que impulso junto a Alberto para acercar la inteligencia artificial y la tecnología a profesionales, docentes, empresas y centros educativos mediante formación práctica y responsable.' : 'An educational initiative I develop alongside Alberto to make AI and technology accessible to professionals, teachers, businesses and schools through practical, responsible training.'}</p>
+            <div className="cv-offers-grid cv-cognalia-grid">
+              {(lang === 'es' ? [
+                ['01', 'Cursos de inteligencia artificial', 'Autor de formación sobre ChatGPT, Copilot en Excel, asistentes y agentes con Gemini y Botpress, automatización, seguridad y privacidad e IA aplicada a la docencia.'],
+                ['02', 'Cognalia Pills', 'Microaprendizaje gratuito mediante contenidos breves sobre prompting, aprendizaje con IA y sesgos, con aplicaciones prácticas.'],
+                ['03', 'Recursos y herramientas', 'Guías, plantillas de prompts, materiales prácticos, Prompt Builder y artículos para aplicar la tecnología con criterio.'],
+                ['04', 'Formación para organizaciones', 'Propuestas online y presenciales adaptadas a las necesidades de empresas, instituciones y centros educativos.']
+              ] : [
+                ['01', 'Artificial intelligence courses', 'Author of courses on ChatGPT, Copilot in Excel, Gemini and Botpress agents, automation, security and privacy, and AI for educators.'],
+                ['02', 'Cognalia Pills', 'Free microlearning on prompting, learning with AI and bias, with practical applications.'],
+                ['03', 'Resources and tools', 'Guides, prompt templates, practical materials, Prompt Builder and articles.'],
+                ['04', 'Training for organisations', 'Online and in-person training tailored to businesses, institutions and schools.']
+              ]).map(([number,title,description]) => <article className="cv-offer-card" key={number}><span className="cv-offer-index">{number}</span><div>{title}</div><p>{description}</p></article>)}
+            </div>
+            <a href="https://cognalia.es/" target="_blank" rel="noreferrer">{lang === 'es' ? 'Visitar Cognalia' : 'Explore Cognalia'} ↗</a>
+            <a href="https://cognalia.es/cursos/" target="_blank" rel="noreferrer">{lang === 'es' ? 'Consultar cursos' : 'Browse courses'} ↗</a>
           </section>
           <EducationSection t={t} styles={styles} lang={lang} education={education} />
           <SkillsSection t={t} styles={styles} lang={lang} skills={skills} />
